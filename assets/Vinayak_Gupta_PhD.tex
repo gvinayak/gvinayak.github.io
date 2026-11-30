@@ -1,0 +1,191 @@
+\documentclass[margin,line]{res}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=black,
+}
+\topmargin -.5in
+\oddsidemargin -.5in
+\evensidemargin -.5in
+\textwidth=6.0in
+\itemsep=0in
+\parsep=0in
+
+% % if using pdflatex:
+% \setlength{\pdfpagewidth}{\paperwidth}
+% \setlength{\pdfpageheight}{\paperheight}
+
+\newenvironment{list1}{
+  \begin{list}{\ding{113}}{%
+      \setlength{\itemsep}{0in}
+      \setlength{\parsep}{0in} \setlength{\parskip}{0in}
+      \setlength{\topsep}{0in} \setlength{\partopsep}{0in}
+      \setlength{\leftmargin}{0.17in}}}{\end{list}}
+\newenvironment{list2}{
+  \begin{list}{$\bullet$}{%
+      \setlength{\itemsep}{0.03in}
+      \setlength{\parsep}{0in} \setlength{\parskip}{0in}
+      \setlength{\topsep}{0in} \setlength{\partopsep}{0in}
+      \setlength{\leftmargin}{0.2in}}}{\end{list}}
+
+% Commands for same vspace:
+\newcommand{\vsmall}{\vspace{.05in}}
+\newcommand{\vsmalln}{\vspace{-.05in}}
+\newcommand{\vlarge}{\vspace{.15in}}
+\newcommand{\vlargen}{\vspace{-.15in}}
+\newcommand{\vlist}{\vspace{-0.23cm}}
+\newcommand{\listbullet}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\begin{document}
+\name{{\Large Vinayak Gupta}\vspace*{.01in}}
+
+\begin{resume}
+
+% Contact Information
+\section{\sc Contact}
+{\footnotesize \faEnvelope} \href{mailto:guptavinayak51@gmail.com}{guptavinayak51@gmail.com} \hfill {\footnotesize \faHome} \href{https://gvinayak.github.io/}{gvinayak.github.io} \hfill {\small \faLinkedin} \href{https://www.linkedin.com/in/guptavinayak51/}{LinkedIn} \hfill {\small \faGraduationCap} \href{https://scholar.google.com/citations?hl=en&user=tQuRm1AAAAAJ&view_op=list_works&sortby=pubdate}{Google Scholar}
+
+\section{\sc Experience}
+
+{\bf Chan Zuckerberg Biohub}\\
+{\it Senior AI Researcher} \hfill {Jan.\ 2026 -- Present}\\
+Working on optimized training and data pipelines for biology foundation models.
+\begin{list2}
+\item \textbf{Data curation:} Lead the data ingestion pipeline for multiple foundation models. Developed a microscopy sample-selection algorithm that let a model trained on 5M images match an iBOT-pretrained ViT trained on 1B (200$\times$ fewer); random sampling needs 6$\times$ more data to match.
+\item \textbf{Training infrastructure:} Optimized dataloaders for multi-GPU training, cutting data loading times; made the pipeline platform-independent across local GPUs, AWS, and Databricks.
+\item \textbf{World models:} Researching how cellular perturbations propagate across gene expression and microscopy images.
+\end{list2}
+
+\vspace{-.1cm}
+\textbf{Lawrence Livermore National Laboratory}\\
+\emph{AI Research Staff Member - III} \hfill Sep.\ 2025 -- Jan.\ 2026 \\
+\emph{AI Research Staff Member - II} \hfill Aug.\ 2024 -- Sep.\ 2025 \\
+AI lead on DOE and LLNL LDRD-funded projects in AI for healthcare and multi-omics.
+\begin{list2}
+\item \textbf{Genomic Foundation Models:} Built the AI backbone and co-led ideation with biologists; proposed a joint DNA--protein benchmark and framework that outperforms existing models.
+\item \textbf{Healthcare AI:} Built disease models on Kaiser Permanente records and a technique to adapt external patient data, improving generalizability; invited to stay on as an external collaborator.
+\item \textbf{Smart Manufacturing (DOE, Sandia--LLNL):} Co-wrote the proposal and led scan-path parameter prediction for laser-based 3D printing, producing the project's first results.
+\item Managed distributed training on national lab supercomputers (e.g., \href{https://hpc.llnl.gov/hardware/compute-platforms/tuolumne}{\underline{Tuolumne}}).
+\end{list2}
+
+\vspace{-.1cm}
+{\bf Paul G. Allen School of Computer Science \& Engineering}\\
+{\it Postdoctoral Researcher -  University of Washington} \hfill {Apr.\ 2023 -- May 2024}\\
+Researcher under Prof. Tim Althoff, on making LLMs reason with multi-modal time-series data.
+\begin{list2}
+\item \textbf{LLMs for forecasting:} Showed LLMs add little for time-series forecasting and proposed simpler, scalable architectures; called \href{https://www.linkedin.com/posts/activity-7277244147206373380-Qguo/}{\underline{``\textit{One of the biggest revelations of 2024}''}}.
+
+\item \textbf{Reasoning benchmark:} Released a time-series understanding benchmark adopted by \textbf{Apple} and \textbf{ByteDance} to evaluate LLM reasoning over temporal and textual data.
+
+\item \textbf{LLM security:} Built a prompt-injection dataset (25k+ HuggingFace downloads) used by \textbf{Google} and \textbf{Neudesic (IBM)}, and a defense framework treating prompts as programs that influenced \textbf{GitHub}'s test generation.
+\end{list2}
+
+\vspace{-.1cm}
+{\bf IBM Research}\\
+{\em Research Scientist} \hfill {Aug. 2022 -- Mar. 2023}\\
+With the \href{https://www.ibm.com/products/watsonx-data}{\underline{WatsonX Data \& AI}} team, enabled Watson-Core to perform business-intelligence tasks such as data denoising using only text commands. Built the first functional prototype replacing Watson-Core with an LLM backend and led a tutorial on \href{https://research.ibm.com/publications/tutorial-on-advances-in-nlp-research-for-automated-business-intelligence}{\underline{intelligent agents}}.
+
+\vspace{-.1cm}
+{\bf Amazon} -- {\em Applied Science Intern} \hfill {Jan. 2022 -- Jun. 2022}\\
+Modeled Amazon Pay user-item preferences to predict purchases for well-timed coupon recommendations, and tested methods to handle missing events in purchase histories.
+
+\vspace{-.1cm}
+{\bf Siemens Healthcare} -- {\em Research Intern} \hfill {May 2016 -- Jan. 2017} \\
+Built computer vision models, including video super-resolution, to enhance X-ray imaging on Siemens Multimobil 5C equipment. Tech-Intern Rating: 1 (Highest Possible).
+
+\section{\sc Education}
+{\bf Indian Institute of Technology (IIT) Delhi}\\
+\vlargen
+\begin{list1}
+\item[] \textit{Ph.D. in Machine Learning. \hfill 2017 -- 2022}
+\item[] \quad $\small{\bullet}$ \, Institute Nominee for ACM SIGKDD and ACM Doctoral Dissertation Awards.
+\item[] \quad $\small{\bullet}$ \, Institute-wide Distinction in Doctoral Research Award.
+\end{list1}
+\vsmalln
+{\bf Indian Institute of Information Technology (IIIT) Jabalpur}\\
+\vlargen
+\begin{list1}
+\item[] \textit{B. Tech. in Computer Science \& Engineering. \hfill 2013 -- 2017}
+\item[] \quad $\small{\bullet}$ \, Silver Medal Nominee for Best Undergraduate Thesis.
+\end{list1}
+
+\section{\sc Skills}
+PyTorch, Ray (Train/Data), Slurm, multi-node GPU training on HPC, mixed precision, profiling, PEFT, vLLM, LLM fine-tuning \& evaluation, CUDA basics.
+
+\section{\sc Preprints}
+{\small \textit{(* denotes equal contribution)}}\\
+\textbf{\href{https://arxiv.org/pdf/2607.22877}{Towards Trustworthy Physical Intelligence: From Theory to Practice.}}\\
+W. Yang, ..., \textbf{V. Gupta}, A. Banerjee, Y. Feng, Y. Bengio, and P. Qi.
+
+\vlist \textbf{Geno-Prot: A Benchmark for Multimodal Genomic--Proteomic Modeling.}\\
+\textbf{V. Gupta}*, J. Wakim*, J. Marti, J. Allen, B. Bartoldson, B. Kailkhura.
+
+\section{\sc Selected Publications}
+\textbf{\href{https://aclanthology.org/2026.findings-acl.2082/}{Proper Agents: Proactivity Driven Personalized Agents for Knowledge Gaps.}}\\
+K. Kaur*, \textbf{V. Gupta*}, A. Gupta, and C. Shah.\\ Association for Computational Linguistics (\textbf{ACL}), 2026.
+
+\vlist
+\textbf{\href{https://ojs.aaai.org/index.php/AAAI/article/view/33724}{Differentiable Adversarial Attacks for Marked Temporal Point Processes.}}\\
+P. Chakraborty*, \textbf{V. Gupta*}, R. Rahul, S. Bedathur, and A. De.\\
+AAAI Conference on Artificial Intelligence (\textbf{AAAI}), 2025.
+
+\vlist \textbf{\href{https://dl.acm.org/doi/10.1145/3774778}{Efficient and Responsible Adaptation of LLMs for Equitable Top-k Recommendations.}}\\
+K. Kaur, \textbf{V. Gupta}, M. Chadha, and C. Shah.\\
+ACM Transactions on Recommender Systems (\textbf{TORS}), 2026.
+
+\vlist \textbf{\href{https://openreview.net/forum?id=DV15UbHCY1}{Are Language Models Actually Useful for Time Series Forecasting?}}\\
+M. Tan, M. Merrill, \textbf{V. Gupta}, T. Althoff, and T. Hartvigsen. \\
+Neural Information Processing Systems (\textbf{NeurIPS}), 2024. \textbf{(Spotlight, 500+ citations)}
+
+\vlist \textbf{\href{https://aclanthology.org/2024.findings-emnlp.201/}{Language Models Still Struggle to Zero-shot Reason about Time Series.}}\\
+M. Merrill, M. Tan, \textbf{V. Gupta}, T. Hartvigsen, and T. Althoff. \\
+Empirical Methods in Natural Language Processing (\textbf{EMNLP}), 2024.
+
+\vlist \textbf{\href{https://www.computer.org/csdl/proceedings-article/spw/2024/548700a112/1YiWkfh8fV6}{Defending Multi-modal Language Models Against Image-Based Prompt Attacks.}}\\
+R. Sharma, \textbf{V. Gupta}, and D. Grossman.\\
+Workshop on Security Architectures for Generative AI (\textbf{SAGAI}), IEEE S\&P 2024.
+
+\vlist \textbf{\href{https://ojs.aaai.org/index.php/AAAI/article/view/20317}{Learning Point Processes for Efficient Retrieval of Continuous Time Event Sequences.}}\\
+\textbf{V. Gupta}, S. Bedathur, and A. De.\\
+AAAI Conference on Artificial Intelligence (\textbf{AAAI}), 2022.
+
+\vlist \textbf{\href{https://dl.acm.org/doi/10.1145/3534678.3539477}{ProActive: Self-Attentive Temporal Point Process Flows for Activity Sequences.}}\\
+\textbf{V. Gupta} and S. Bedathur.\\
+ACM SIGKDD Conference on Knowledge Discovery and Data Mining (\textbf{KDD}), 2022.
+
+\vlist \textbf{\href{https://proceedings.mlr.press/v130/gupta21a.html}{Learning Temporal Point Processes with Intermittent Observations.}}\\
+\textbf{V. Gupta}, S. Bedathur, S. Bhattacharya, and A. De.\\
+Conference on Artificial Intelligence and Statistics (\textbf{AISTATS}), 2021.
+
+\section{\sc Recognitions \\and Grants}
+Microsoft Accelerate Foundation Models Research Program \hfill 2024
+
+\vlist NASSCOM AI Game-Changers of India: Runner-Up in ML Fundamentals Category. \hfill 2022
+
+\vlist Outstanding Doctoral Paper Award: The First Intl. Conference on AI-ML Systems. \hfill 2021
+
+\vspace{-0.1cm}
+\section{\sc Media}
+\textbf{IBM Developer}: \textit{``IBM Granite Models for Time Series Forecasting''}, based on our NeurIPS paper.
+
+\vlist \textbf{Neudesic (IBM)}: Prompt-injection classification for content safety, built on my SPML dataset.
+
+\vlist \textbf{Rebellion Research} and \textbf{LG AI Research}: Articles featuring our NeurIPS 2024 paper.
+
+\vlist \textbf{INDIAai (MeitY, Govt.\ of India)}: Featured among AI experts in India. \hfill 2022
+
+\section{\sc Invited Talks}
+USC, Allen Institute, and Snap (2024); ML4H panelist (2023); Georgia Tech, U. Michigan, UC San Diego, Notre Dame, TU Munich, and IBM Research (2022); MIT-IBM Watson AI Lab (2019).
+
+\vspace{-0.1cm}
+\section{\sc Service}
+\textbf{Organizer:} Workshop on Human-Centered Proactive and Personalized Agents, ACM CHIIR 2026.
+
+\vlist \textbf{Mentoring:} Mentored 5+ PhD students, at UW and IITs (now at Stanford, CMU, and Amazon).
+
+\vlist \textbf{PC Member:} AAAI 2022--2027, IJCAI 2022--2026, ECML-PKDD 2024--2026, SIGIR, WWW, NeurIPS workshops, and several ACM, IEEE, Springer, and Elsevier journals.
+
+\end{resume}
+\end{document}
